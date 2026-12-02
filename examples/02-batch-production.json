@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "lyricslab-song-skill",
+  "scenario": "10-Track Album Synced LRC & SRT Caption Pipeline",
+  "tool": "https://lyricslab.net/lyrics-to-song",
+  "methodology": "https://lyricslab.net/methodology",
+  "input": {
+    "directory": "./album-lrc",
+    "encoding": "utf-8-no-bom",
+    "exportFormats": [
+      "lrc",
+      "srt",
+      "vtt"
+    ]
+  },
+  "expectedQaOutcome": {
+    "monotonicTimestamps": true,
+    "zeroEncodingErrors": true
+  }
+}

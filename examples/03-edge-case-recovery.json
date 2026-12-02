@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "lyricslab-song-skill",
+  "scenario": "Bilingual Chorus (English + Spanish) Cadence Repair",
+  "tool": "https://lyricslab.net/lyrics-to-song",
+  "methodology": "https://lyricslab.net/methodology",
+  "input": {
+    "bpm": 98,
+    "issue": "syllable-overflow-on-bar-3",
+    "fix": "trim-adjectives-preserve-internal-rhyme"
+  },
+  "expectedQaOutcome": {
+    "syllableCountPerBar": "8-10",
+    "naturalStressAlignment": true
+  }
+}
